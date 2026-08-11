@@ -15,6 +15,7 @@ public class AuthController : ControllerBase
     private readonly UserManager<ApplicationUser> _userManager;
     private readonly IJwtService _jwtService;
 
+//Add Constructor
     public AuthController(
         UserManager<ApplicationUser> userManager,
         IJwtService jwtService,ILogger<AuthController> logger)
