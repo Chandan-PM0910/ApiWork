@@ -1,0 +1,155 @@
+2026-07-30 12:14:13.348 +05:30 [INF] User profile is available. Using 'C:\Users\Chandan.10.Kumar\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-30 12:14:13.479 +05:30 [INF] Now listening on: http://localhost:5027
+2026-07-30 12:14:13.481 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-30 12:14:13.481 +05:30 [INF] Hosting environment: Development
+2026-07-30 12:14:13.481 +05:30 [INF] Content root path: C:\DevWorksByChandan\ApiWork\productApi
+2026-07-30 12:14:13.894 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2026-07-30 12:14:14.011 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 117.5583ms
+2026-07-30 12:14:14.029 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-30 12:14:14.033 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 3.7955ms
+2026-07-30 12:14:14.123 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2026-07-30 12:14:14.243 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 119.88ms
+2026-07-30 12:14:23.261 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/auth/login - application/json 47
+2026-07-30 12:14:23.309 +05:30 [INF] CORS policy execution successful.
+2026-07-30 12:14:23.349 +05:30 [INF] Executing endpoint 'ProductApi.Controllers.AuthController.Login (productApi)'
+2026-07-30 12:14:23.388 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(LoginDto) on controller ProductApi.Controllers.AuthController (productApi).
+2026-07-30 12:14:23.629 +05:30 [INF] LoginData {"Email":"string","Password":"string","$type":"LoginDto"}
+2026-07-30 12:14:23.640 +05:30 [INF] Executed action ProductApi.Controllers.AuthController.Login (productApi) in 245.2979ms
+2026-07-30 12:14:23.641 +05:30 [INF] Executed endpoint 'ProductApi.Controllers.AuthController.Login (productApi)'
+2026-07-30 12:14:23.646 +05:30 [ERR] HTTP POST /api/auth/login responded 500 in 295.3396 ms
+System.Exception: Database Connection Failed
+   at ProductApi.Controllers.AuthController.Login(LoginDto model) in C:\DevWorksByChandan\ApiWork\productApi\Controllers\AuthController.cs:line 56
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-07-30 12:14:23.690 +05:30 [ERR] Unhandled Exception Occurred. Path: /api/auth/login
+System.Exception: Database Connection Failed
+   at ProductApi.Controllers.AuthController.Login(LoginDto model) in C:\DevWorksByChandan\ApiWork\productApi\Controllers\AuthController.cs:line 56
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\DevWorksByChandan\ApiWork\productApi\Middleware\GlobalExceptionMiddleware.cs:line 19
+2026-07-30 12:14:23.714 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/auth/login - 500 null application/json 452.405ms
+2026-07-30 12:16:12.190 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2026-07-30 12:16:12.192 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 1.4724ms
+2026-07-30 12:16:12.227 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-30 12:16:12.228 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.7238ms
+2026-07-30 12:16:12.347 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2026-07-30 12:16:12.354 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.0679ms
+2026-07-30 12:16:32.509 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/auth/login - application/json 47
+2026-07-30 12:16:32.511 +05:30 [INF] CORS policy execution successful.
+2026-07-30 12:16:32.514 +05:30 [INF] Executing endpoint 'ProductApi.Controllers.AuthController.Login (productApi)'
+2026-07-30 12:16:32.536 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(LoginDto) on controller ProductApi.Controllers.AuthController (productApi).
+2026-07-30 12:16:32.575 +05:30 [INF] LoginData {"Email":"string","Password":"string","$type":"LoginDto"}
+2026-07-30 12:16:34.198 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@normalizedEmail='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."FirstName", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."RefreshToken", "a"."RefreshTokenExpiryTime", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-07-30 12:16:34.223 +05:30 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-07-30 12:16:34.247 +05:30 [INF] Executed action ProductApi.Controllers.AuthController.Login (productApi) in 1710.3096ms
+2026-07-30 12:16:34.248 +05:30 [INF] Executed endpoint 'ProductApi.Controllers.AuthController.Login (productApi)'
+2026-07-30 12:16:34.249 +05:30 [INF] HTTP POST /api/auth/login responded 401 in 1735.0456 ms
+2026-07-30 12:16:34.260 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/auth/login - 401 null application/problem+json; charset=utf-8 1750.6144ms
+2026-07-30 12:23:27.708 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2026-07-30 12:23:27.708 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 0.6436ms
+2026-07-30 12:23:27.724 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-30 12:23:27.724 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.6502ms
+2026-07-30 12:23:27.869 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2026-07-30 12:23:27.872 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 2.5581ms
+2026-07-30 12:26:29.802 +05:30 [INF] Application is shutting down...
+2026-07-30 13:03:20.962 +05:30 [INF] User profile is available. Using 'C:\Users\Chandan.10.Kumar\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-30 13:03:21.056 +05:30 [INF] Now listening on: http://localhost:5027
+2026-07-30 13:03:21.057 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-30 13:03:21.057 +05:30 [INF] Hosting environment: Development
+2026-07-30 13:03:21.057 +05:30 [INF] Content root path: C:\DevWorksByChandan\ApiWork\productApi
+2026-07-30 13:03:22.484 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2026-07-30 13:03:22.545 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-30 13:03:22.556 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 10.8608ms
+2026-07-30 13:03:22.630 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 148.9215ms
+2026-07-30 13:03:22.636 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-30 13:03:22.637 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.8026ms
+2026-07-30 13:03:22.694 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2026-07-30 13:03:22.864 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 169.643ms
+2026-07-30 13:03:22.867 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2026-07-30 13:03:22.889 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.7477ms
+2026-07-30 13:03:32.064 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/auth/login - application/json 47
+2026-07-30 13:03:32.121 +05:30 [INF] CORS policy execution successful.
+2026-07-30 13:03:32.208 +05:30 [INF] Executing endpoint 'ProductApi.Controllers.AuthController.Login (productApi)'
+2026-07-30 13:03:32.256 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(LoginDto) on controller ProductApi.Controllers.AuthController (productApi).
+2026-07-30 13:03:32.523 +05:30 [INF] LoginData {"Email":"string","Password":"string","$type":"LoginDto"}
+2026-07-30 13:03:34.053 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@normalizedEmail='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."FirstName", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."RefreshToken", "a"."RefreshTokenExpiryTime", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-07-30 13:03:34.077 +05:30 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-07-30 13:03:34.101 +05:30 [INF] Executed action ProductApi.Controllers.AuthController.Login (productApi) in 1837.1568ms
+2026-07-30 13:03:34.102 +05:30 [INF] Executed endpoint 'ProductApi.Controllers.AuthController.Login (productApi)'
+2026-07-30 13:03:34.108 +05:30 [INF] HTTP POST /api/auth/login responded 401 in 1899.4532 ms
+2026-07-30 13:03:34.124 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/auth/login - 401 null application/problem+json; charset=utf-8 2060.4627ms
+2026-07-30 13:04:04.186 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2026-07-30 13:04:04.187 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 0.8865ms
+2026-07-30 13:04:04.193 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2026-07-30 13:04:04.194 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 0.4744ms
+2026-07-30 13:04:04.234 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-30 13:04:04.234 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.4629ms
+2026-07-30 13:04:04.236 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-30 13:04:04.237 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.5551ms
+2026-07-30 13:04:04.325 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2026-07-30 13:04:04.329 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 3.1459ms
+2026-07-30 13:04:04.331 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2026-07-30 13:04:04.334 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 3.117ms
+2026-07-30 13:04:14.660 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/auth/login - application/json 47
+2026-07-30 13:04:14.662 +05:30 [INF] CORS policy execution successful.
+2026-07-30 13:04:14.664 +05:30 [INF] Executing endpoint 'ProductApi.Controllers.AuthController.Login (productApi)'
+2026-07-30 13:04:14.680 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(LoginDto) on controller ProductApi.Controllers.AuthController (productApi).
+2026-07-30 13:04:14.693 +05:30 [INF] LoginData {"Email":"string","Password":"string","$type":"LoginDto"}
+2026-07-30 13:04:14.697 +05:30 [INF] Executed action ProductApi.Controllers.AuthController.Login (productApi) in 15.8822ms
+2026-07-30 13:04:14.698 +05:30 [INF] Executed endpoint 'ProductApi.Controllers.AuthController.Login (productApi)'
+2026-07-30 13:04:14.699 +05:30 [ERR] HTTP POST /api/auth/login responded 500 in 34.5501 ms
+System.Exception: Database Connection Failed
+   at ProductApi.Controllers.AuthController.Login(LoginDto model)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-07-30 13:04:14.738 +05:30 [ERR] Unhandled exception occurred
+2026-07-30 13:04:14.747 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/auth/login - 500 null application/json; charset=utf-8 86.5185ms
+2026-07-30 13:04:31.750 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2026-07-30 13:04:31.750 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 0.8001ms
+2026-07-30 13:04:31.778 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-30 13:04:31.779 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.367ms
+2026-07-30 13:04:31.887 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2026-07-30 13:04:31.890 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 3.0332ms
+2026-07-30 13:04:54.535 +05:30 [INF] Application is shutting down...
